@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>RAKHI'S MAKEOVERS .2ND | Premium Beauty Salon — Hair, Skin & Bridal</title>
+  <meta name="description" content="RAKHI'S MAKEOVERS .2ND — Luxury beauty salon offering professional hair, skin, bridal makeup, nails & spa services. 35+ years experience. Book your appointment today!">
+  <meta name="keywords" content="beauty salon, bridal makeup, hair spa, facial, keratin treatment, salon Mumbai, Rakhi's Makeovers, hair color, manicure, pedicure">
+  <meta name="author" content="RAKHI'S MAKEOVERS .2ND">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.rakhismakeovers.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RAKHI'S MAKEOVERS .2ND | Premium Beauty Salon">
+  <meta property="og:description" content="Professional Beauty, Hair, Skin & Bridal Makeovers. Book your luxury salon experience today.">
+  <meta property="og:url" content="https://www.rakhismakeovers.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138d2694cd12?w=1200&q=80">
+  <meta property="og:site_name" content="RAKHI'S MAKEOVERS .2ND">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAKHI'S MAKEOVERS .2ND | Premium Beauty Salon">
+  <meta name="twitter:description" content="Professional Beauty, Hair, Skin & Bridal Makeovers.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1560066984-138d2694cd12?w=1200&q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Swiper -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <!-- GLightbox -->
+  <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+
+  <!-- Schema.org Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "RAKHI'S MAKEOVERS .2ND",
+    "image": "https://images.unsplash.com/photo-1560066984-138d2694cd12?w=1200&q=80",
+    "url": "https://www.rakhismakeovers.com",
+    "telephone": "+919876543210",
+    "email": "info@rakhismakeovers.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Beauty Lane, Fashion Street",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400001",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.0760,
+      "longitude": 72.8777
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "20:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "18:00"}
+    ],
+    "priceRange": "₹₹",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "120"
+    }
+  }
+  </script>
+</head>
+<body class="loading">
+
+  <!-- Loading Screen -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">RAKHI'S MAKEOVERS .2ND</div>
+    <div class="loader-spinner" role="status"><span class="sr-only">Loading...</span></div>
+  </div>
+
+  <!-- Cookie Consent -->
+  <div id="cookieConsent" role="dialog" aria-label="Cookie consent">
+    <div class="cookie-inner container">
+      <p>We use cookies to enhance your browsing experience. By continuing, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+      <button id="acceptCookies" class="btn-rose btn-sm">Accept Cookies</button>
+    </div>
+  </div>
+
+  <!-- Search Popup -->
+  <div id="searchPopup" aria-hidden="true">
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="Search services, pages..." aria-label="Search website">
+      <button class="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" aria-hidden="true" role="dialog">
+    <div class="success-content">
+      <div class="success-icon"><i class="fas fa-check"></i></div>
+      <h3 class="success-title">Success!</h3>
+      <p class="success-message">Your request has been submitted.</p>
+      <button class="btn-rose success-close mt-3">Close</button>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-custom" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">RAKHI'S MAKEOVERS <span class="text-rose">.2ND</span></a>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button class="search-toggle" aria-label="Open search"><i class="fas fa-search"></i></button>
+        <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="navbar-toggler-icon-custom"><span></span><span></span><span></span></div>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="appointment.html">Book Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <button class="search-toggle d-none d-lg-flex" aria-label="Open search"><i class="fas fa-search"></i></button>
+          <button class="theme-toggle d-none d-lg-flex" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+          <a href="#" data-phone class="btn-call" aria-label="Call us"><i class="fas fa-phone-alt"></i> <span>Call Now</span></a>
+          <a href="#" data-whatsapp class="btn-whatsapp" aria-label="WhatsApp us"><i class="fab fa-whatsapp"></i> <span>WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home" aria-label="Hero banner">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1560066984-138d2694cd12?w=1920&q=80" alt="Luxury beauty salon interior at RAKHI'S MAKEOVERS .2ND" width="1920" height="1080" fetchpriority="high">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content" data-aos="fade-up">
+        <span class="hero-badge"><i class="fas fa-star me-2"></i> Premium Luxury Salon</span>
+        <h1>Beauty <span>Begins Here</span></h1>
+        <p class="hero-subtitle">Professional Beauty, Hair, Skin &amp; Bridal Makeovers.</p>
+        <div class="hero-buttons">
+          <a href="appointment.html" class="btn-rose"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+          <a href="services.html" class="btn-outline-rose" style="border-color:#fff;color:#fff;"><i class="fas fa-spa"></i> View Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OFFERS BANNER ========== -->
+  <div class="offers-banner" aria-label="Special offers">
+    <div class="offers-marquee">
+      <span><i class="fas fa-gift"></i> 20% OFF on First Visit — Book Now!</span>
+      <span><i class="fas fa-heart"></i> Bridal Package Starting at ₹25,000</span>
+      <span><i class="fas fa-sparkles"></i> Free Hair Spa with Keratin Treatment</span>
+      <span><i class="fas fa-tag"></i> Mon-Wed: 15% Off All Facials</span>
+      <span><i class="fas fa-gift"></i> 20% OFF on First Visit — Book Now!</span>
+      <span><i class="fas fa-heart"></i> Bridal Package Starting at ₹25,000</span>
+      <span><i class="fas fa-sparkles"></i> Free Hair Spa with Keratin Treatment</span>
+      <span><i class="fas fa-tag"></i> Mon-Wed: 15% Off All Facials</span>
+    </div>
+  </div>
+
+  <!-- ========== COUNTERS ========== -->
+  <section class="counters-section" aria-label="Salon statistics">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="counter-box">
+            <div class="counter-icon"><i class="fas fa-award"></i></div>
+            <div class="counter-number" data-target="35" data-suffix="+">0</div>
+            <div class="counter-label">Years Experience</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="counter-box">
+            <div class="counter-icon"><i class="fas fa-users"></i></div>
+            <div class="counter-number" data-target="10000" data-suffix="+">0</div>
+            <div class="counter-label">Happy Clients</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="counter-box">
+            <div class="counter-icon"><i class="fas fa-star"></i></div>
+            <div class="counter-number" data-target="120" data-suffix="+">0</div>
+            <div class="counter-label">Reviews</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="counter-box">
+            <div class="counter-icon"><i class="fas fa-smile"></i></div>
+            <div class="counter-number" data-target="100" data-suffix="%">0</div>
+            <div class="counter-label">Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about-section" id="about" aria-label="About us">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="about-image-wrap">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Professional salon team at RAKHI'S MAKEOVERS .2ND" loading="lazy" width="800" height="500">
+            <div class="about-badge">
+              <div class="years">35+</div>
+              <div class="text">Years of Excellence</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="about-content">
+            <span class="section-subtitle">About Us</span>
+            <h2 class="section-title">Your Trusted Beauty Destination</h2>
+            <p>Welcome to RAKHI'S MAKEOVERS .2ND — where luxury meets artistry. For over three decades, we have been transforming lives with our expert cosmetology services, premium products, and personalized care in a serene, hygienic environment.</p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon"><i class="fas fa-user-graduate"></i></div>
+                <div><h5>Experienced Cosmetology Experts</h5><p>Certified professionals with decades of expertise.</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon"><i class="fas fa-user-friends"></i></div>
+                <div><h5>Professional Staff</h5><p>Friendly, skilled team dedicated to your beauty.</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon"><i class="fas fa-gem"></i></div>
+                <div><h5>Premium Products</h5><p>Only top international brands used.</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon"><i class="fas fa-tags"></i></div>
+                <div><h5>Affordable Packages</h5><p>Luxury services at competitive prices.</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <div><h5>Clean Environment</h5><p>Sterilized tools &amp; sanitized spaces.</p></div>
+              </div>
+            </div>
+            <a href="about.html" class="btn-rose mt-4"><i class="fas fa-arrow-right"></i> Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES (Featured) ========== -->
+  <section class="services-section" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Our Services</span>
+        <h2 class="section-title">Premium Beauty Treatments</h2>
+        <p class="section-desc">Discover our wide range of professional hair, skin, nail, and makeup services crafted for your unique beauty needs.</p>
+      </div>
+      <div class="row g-4" id="servicesGrid">
+        <!-- Services injected via data attributes - first 8 featured -->
+      </div>
+      <div class="text-center mt-5" data-aos="fade-up">
+        <a href="services.html" class="btn-outline-rose"><i class="fas fa-th-large"></i> View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PACKAGES ========== -->
+  <section class="packages-section" id="packages" aria-label="Price packages">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Pricing</span>
+        <h2 class="section-title">Premium Packages</h2>
+        <p class="section-desc">Choose the perfect package tailored to your beauty goals and budget.</p>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="package-card">
+            <div class="package-icon"><i class="fas fa-leaf"></i></div>
+            <h3 class="package-name">Basic Package</h3>
+            <div class="package-price">₹999<span>/session</span></div>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> Hair Cut &amp; Styling</li>
+              <li><i class="fas fa-check"></i> Basic Cleanup</li>
+              <li><i class="fas fa-check"></i> Threading</li>
+              <li><i class="fas fa-check"></i> Complimentary Tea</li>
+            </ul>
+            <a href="appointment.html" class="btn-outline-rose w-100">Book Now</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="package-card">
+            <div class="package-icon"><i class="fas fa-medal"></i></div>
+            <h3 class="package-name">Silver Package</h3>
+            <div class="package-price">₹2,499<span>/session</span></div>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> Hair Spa + Cut</li>
+              <li><i class="fas fa-check"></i> Classic Facial</li>
+              <li><i class="fas fa-check"></i> Manicure &amp; Pedicure</li>
+              <li><i class="fas fa-check"></i> Waxing (Full Arms &amp; Legs)</li>
+            </ul>
+            <a href="appointment.html" class="btn-outline-rose w-100">Book Now</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="package-card featured">
+            <span class="package-badge">Popular</span>
+            <div class="package-icon"><i class="fas fa-crown"></i></div>
+            <h3 class="package-name">Gold Package</h3>
+            <div class="package-price">₹4,999<span>/session</span></div>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> Keratin / Smoothening</li>
+              <li><i class="fas fa-check"></i> Hydra Facial</li>
+              <li><i class="fas fa-check"></i> Gel Manicure &amp; Pedicure</li>
+              <li><i class="fas fa-check"></i> Full Body Wax + Bleach</li>
+              <li><i class="fas fa-check"></i> Party Makeup</li>
+            </ul>
+            <a href="appointment.html" class="btn-rose w-100">Book Now</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="package-card">
+            <div class="package-icon"><i class="fas fa-ring"></i></div>
+            <h3 class="package-name">Bridal Package</h3>
+            <div class="package-price">₹25,000<span>/package</span></div>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> HD Bridal Makeup</li>
+              <li><i class="fas fa-check"></i> Hair Styling &amp; Draping</li>
+              <li><i class="fas fa-check"></i> Pre-Bridal Facials (3 Sessions)</li>
+              <li><i class="fas fa-check"></i> Manicure, Pedicure &amp; Wax</li>
+              <li><i class="fas fa-check"></i> Trial Session Included</li>
+            </ul>
+            <a href="appointment.html" class="btn-outline-rose w-100">Book Now</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="package-card">
+            <div class="package-icon"><i class="fas fa-gem"></i></div>
+            <h3 class="package-name">Luxury Package</h3>
+            <div class="package-price">₹49,999<span>/package</span></div>
+            <ul class="package-features">
+              <li><i class="fas fa-check"></i> Airbrush Bridal Makeup</li>
+              <li><i class="fas fa-check"></i> Complete Hair Transformation</li>
+              <li><i class="fas fa-check"></i> Full Spa &amp; Skin Care</li>
+              <li><i class="fas fa-check"></i> Nail Art &amp; Extensions</li>
+              <li><i class="fas fa-check"></i> Personal Beauty Consultant</li>
+            </ul>
+            <a href="appointment.html" class="btn-outline-rose w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="packages.html" class="btn-rose"><i class="fas fa-tags"></i> View All Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY PREVIEW ========== -->
+  <section class="gallery-section" id="gallery" aria-label="Photo gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Gallery</span>
+        <h2 class="section-title">Our Work Speaks</h2>
+        <p class="section-desc">Browse our portfolio of stunning transformations and salon artistry.</p>
+      </div>
+      <div class="gallery-filters" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hair">Hair</button>
+        <button class="filter-btn" data-filter="skin">Skin</button>
+        <button class="filter-btn" data-filter="bridal">Bridal</button>
+        <button class="filter-btn" data-filter="nails">Nails</button>
+        <button class="filter-btn" data-filter="facial">Facial</button>
+      </div>
+      <div class="gallery-grid" id="homeGallery"></div>
+      <div class="text-center mt-4">
+        <a href="gallery.html" class="btn-outline-rose"><i class="fas fa-images"></i> View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEFORE & AFTER ========== -->
+  <section class="before-after-section" aria-label="Before and after transformations">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Transformations</span>
+        <h2 class="section-title">Before &amp; After</h2>
+        <p class="section-desc">See the stunning results our expert team delivers every day.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="ba-card">
+            <div class="ba-images">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=400&q=80" alt="Before hair treatment" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2bce?w=400&q=80" alt="After hair treatment" loading="lazy">
+              <span class="ba-label before">Before</span>
+              <span class="ba-label after">After</span>
+            </div>
+            <div class="ba-info"><h5>Keratin Hair Transformation</h5></div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="ba-card">
+            <div class="ba-images">
+              <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80" alt="Before bridal makeup" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1487412947707-4903a9f2e962?w=400&q=80" alt="After bridal makeup" loading="lazy">
+              <span class="ba-label before">Before</span>
+              <span class="ba-label after">After</span>
+            </div>
+            <div class="ba-info"><h5>HD Bridal Makeup</h5></div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="ba-card">
+            <div class="ba-images">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d880?w=400&q=80" alt="Before facial treatment" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&q=80" alt="After facial treatment" loading="lazy">
+              <span class="ba-label before">Before</span>
+              <span class="ba-label after">After</span>
+            </div>
+            <div class="ba-info"><h5>Hydra Facial Glow</h5></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section" id="testimonials" aria-label="Customer testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-desc">Real stories from our happy clients who trust us with their beauty.</p>
+      </div>
+      <div class="swiper testimonial-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Priya Sharma" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text">"My bridal makeup was absolutely flawless! Rakhi and her team made me feel like a princess on my special day. Highly recommend for any bride!"</p>
+              <h4 class="testimonial-name">Priya Sharma</h4>
+              <span class="testimonial-role">Bridal Client</span>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Ananya Patel" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text">"Best keratin treatment I've ever had! My hair has never looked this smooth and shiny. The salon ambiance is so relaxing and luxurious."</p>
+              <h4 class="testimonial-name">Ananya Patel</h4>
+              <span class="testimonial-role">Regular Client</span>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Rahul Mehta" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text">"Got my wife's engagement makeup done here. The HD makeup looked stunning in photos and lasted all evening. Professional service throughout!"</p>
+              <h4 class="testimonial-name">Rahul Mehta</h4>
+              <span class="testimonial-role">Engagement Client</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-pagination swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GOOGLE REVIEWS ========== -->
+  <section class="reviews-section" aria-label="Google reviews">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Reviews</span>
+        <h2 class="section-title">Google Reviews</h2>
+        <div class="google-badge"><i class="fab fa-google"></i> 4.9 ★ Rating — 120+ Reviews</div>
+      </div>
+      <div class="swiper reviews-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Google reviewer" loading="lazy">
+                <div><h6>Meera K.</h6><div class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+              </div>
+              <p>"Amazing hydra facial! My skin feels so refreshed. Staff is very professional and the salon is spotlessly clean."</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Google reviewer" loading="lazy">
+                <div><h6>Vikram S.</h6><div class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+              </div>
+              <p>"Great value packages. Took the Gold package and was thoroughly impressed with every service included."</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Google reviewer" loading="lazy">
+                <div><h6>Sneha R.</h6><div class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+              </div>
+              <p>"Best nail extensions in town! The gel polish lasted 3 weeks without chipping. Will definitely come back."</p>
+            </div>
+          </div>
+        </div>
+        <div class="reviews-pagination swiper-pagination mt-4"></div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="#" data-google-reviews class="btn-outline-rose"><i class="fab fa-google"></i> Leave a Review</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSTAGRAM ========== -->
+  <section class="instagram-section" aria-label="Instagram feed">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Follow Us</span>
+        <h2 class="section-title">@rakhismakeovers</h2>
+        <p class="section-desc">Stay inspired with our latest work on Instagram.</p>
+      </div>
+      <div class="insta-grid" data-aos="fade-up">
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=300&q=80" alt="Instagram post - hair styling" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&q=80" alt="Instagram post - makeup" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1604654896290-198856838d1b?w=300&q=80" alt="Instagram post - nails" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=300&q=80" alt="Instagram post - bridal" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d880?w=300&q=80" alt="Instagram post - facial" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+        <a href="#" data-instagram class="insta-item"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=300&q=80" alt="Instagram post - salon" loading="lazy"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq-section" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion accordion-custom" id="faqAccordion" data-aos="fade-up">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">How do I book an appointment?</button></h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">You can book online through our appointment page, call us directly, or message us on WhatsApp. We recommend booking at least 2-3 days in advance for popular services.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Do you offer bridal trial sessions?</button></h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes! Our Bridal Package includes a complimentary trial session. You can also book a separate trial session before choosing your final bridal package.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">What products do you use?</button></h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">We use premium international brands including L'Oréal Professional, Schwarzkopf, MAC, Huda Beauty, OPI, and more for all our hair, skin, and makeup services.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">What are your cancellation policies?</button></h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Please notify us at least 24 hours before your appointment for cancellations or rescheduling. Late cancellations may incur a fee for bridal and premium packages.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter-section" aria-label="Newsletter subscription">
+    <div class="container">
+      <div class="newsletter-box" data-aos="fade-up">
+        <h3>Subscribe to Our Newsletter</h3>
+        <p>Get exclusive offers, beauty tips, and salon updates delivered to your inbox.</p>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter">
+          <button type="submit" class="btn-rose btn-white">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">RAKHI'S MAKEOVERS <span>.2ND</span></div>
+          <p class="footer-desc">Your premier destination for luxury beauty, hair, skin, and bridal services. Experience the art of transformation with our expert team.</p>
+          <div class="footer-social">
+            <a href="#" data-instagram aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" data-facebook aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" data-whatsapp aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="appointment.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html#hair-cut">Hair Services</a></li>
+            <li><a href="services.html#facial">Skin &amp; Facial</a></li>
+            <li><a href="services.html#bridal-makeup">Bridal Makeup</a></li>
+            <li><a href="services.html#manicure">Nail Services</a></li>
+            <li><a href="services.html#massage">Spa &amp; Massage</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Working Hours</h5>
+          <ul class="footer-hours">
+            <li><span>Mon - Sat</span><span>9:00 AM - 8:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM - 6:00 PM</span></li>
+          </ul>
+          <p class="mt-3"><i class="fas fa-phone text-rose me-2"></i> <a href="#" data-phone data-phone-display></a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RAKHI'S MAKEOVERS .2ND. All Rights Reserved.</p>
+        <div>
+          <a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp;
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING BUTTONS ========== -->
+  <div class="floating-buttons">
+    <a href="#" class="float-btn float-whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="#" class="float-btn float-call" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+    <button id="backToTop" class="float-btn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/form.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/slider.js" defer></script>
+</body>
+</html>

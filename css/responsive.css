@@ -1,0 +1,268 @@
+/* ============================================
+   RAKHI'S MAKEOVERS .2ND — Responsive Styles
+   Mobile First Approach
+   ============================================ */
+
+/* ---------- Extra Small (Mobile) — default ---------- */
+@media (max-width: 575.98px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .navbar-custom .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .navbar-actions .btn-call span,
+  .navbar-actions .btn-whatsapp span {
+    display: none;
+  }
+
+  .navbar-actions .btn-call,
+  .navbar-actions .btn-whatsapp {
+    padding: 10px 12px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn-rose,
+  .hero-buttons .btn-outline-rose {
+    width: 100%;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .about-badge {
+    right: 10px;
+    bottom: 10px;
+    padding: 16px 20px;
+  }
+
+  .about-badge .years {
+    font-size: 1.8rem;
+  }
+
+  .about-image-wrap img {
+    height: 350px;
+  }
+
+  .gallery-grid {
+    columns: 1;
+  }
+
+  .insta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .package-card.featured {
+    transform: none;
+  }
+
+  .package-card.featured:hover {
+    transform: translateY(-12px);
+  }
+
+  .form-card {
+    padding: 24px;
+  }
+
+  .floating-buttons {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .float-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 1.1rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input {
+    min-width: 100%;
+  }
+
+  .cookie-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+  }
+
+  .contact-actions .btn-rose,
+  .contact-actions .btn-outline-rose {
+    width: 100%;
+  }
+
+  .ba-images img {
+    height: 200px;
+  }
+}
+
+/* ---------- Small (Landscape Mobile) ---------- */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .gallery-grid {
+    columns: 2;
+  }
+
+  .insta-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Medium (Tablet) ---------- */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .gallery-grid {
+    columns: 2;
+  }
+
+  .insta-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .about-image-wrap img {
+    height: 420px;
+  }
+
+  .navbar-custom .nav-link {
+    padding: 8px 10px !important;
+    font-size: 0.85rem;
+  }
+}
+
+/* ---------- Large (Laptop) ---------- */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .gallery-grid {
+    columns: 3;
+  }
+
+  .insta-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ---------- Extra Large (Desktop) ---------- */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* ---------- XXL (Large Desktop) ---------- */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  section {
+    padding: 110px 0;
+  }
+}
+
+/* ---------- Navbar Collapse Mobile ---------- */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-top: 16px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .navbar-custom .nav-link {
+    color: var(--black) !important;
+    padding: 12px 16px !important;
+  }
+
+  .navbar-custom .navbar-brand {
+    color: var(--rose-gold) !important;
+  }
+
+  .navbar-custom .navbar-toggler-icon-custom span {
+    background: var(--black);
+  }
+
+  .navbar-actions {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--gray-200);
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 90vh;
+  }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  .navbar-custom,
+  .floating-buttons,
+  #loader,
+  #cookieConsent,
+  .offers-banner {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+}
+
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .offers-marquee {
+    animation: none;
+  }
+}
+
+/* ---------- High Contrast ---------- */
+@media (prefers-contrast: high) {
+  :root {
+    --rose-gold: #8b4550;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .btn-rose,
+  .btn-outline-rose {
+    border: 2px solid currentColor;
+  }
+}

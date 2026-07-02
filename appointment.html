@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | RAKHI'S MAKEOVERS .2ND</title>
+  <meta name="description" content="Book your salon appointment online at RAKHI'S MAKEOVERS .2ND. Choose your service, date, and time — we'll confirm shortly.">
+  <link rel="canonical" href="https://www.rakhismakeovers.com/appointment.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+</head>
+<body class="loading">
+
+  <div id="loader"><div class="loader-logo">RAKHI'S MAKEOVERS .2ND</div><div class="loader-spinner"></div></div>
+  <div id="cookieConsent"><div class="cookie-inner container"><p>We use cookies. <a href="privacy.html">Privacy Policy</a></p><button id="acceptCookies" class="btn-rose btn-sm">Accept</button></div></div>
+  <div id="searchPopup"><div class="search-box"><input type="search" id="searchInput" placeholder="Search..."><button class="search-close"><i class="fas fa-times"></i></button><div id="searchResults" class="search-results"></div></div></div>
+  <div id="successModal"><div class="success-content"><div class="success-icon"><i class="fas fa-check"></i></div><h3 class="success-title">Success!</h3><p class="success-message"></p><button class="btn-rose success-close mt-3">Close</button></div></div>
+
+  <nav class="navbar navbar-expand-lg navbar-custom inner-page">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">RAKHI'S MAKEOVERS <span class="text-rose">.2ND</span></a>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button class="search-toggle"><i class="fas fa-search"></i></button>
+        <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"><div class="navbar-toggler-icon-custom"><span></span><span></span><span></span></div></button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link active" href="appointment.html">Book Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <button class="search-toggle d-none d-lg-flex"><i class="fas fa-search"></i></button>
+          <button class="theme-toggle d-none d-lg-flex"><i class="fas fa-moon"></i></button>
+          <a href="#" data-phone class="btn-call"><i class="fas fa-phone-alt"></i> <span>Call Now</span></a>
+          <a href="#" data-whatsapp class="btn-whatsapp"><i class="fab fa-whatsapp"></i> <span>WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Book Appointment</h1>
+      <nav class="breadcrumb-custom"><a href="index.html">Home</a> / <span>Appointment</span></nav>
+    </div>
+  </header>
+
+  <section class="form-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="form-card">
+            <div class="section-header mb-4">
+              <span class="section-subtitle">Schedule</span>
+              <h2 class="section-title">Book Your Visit</h2>
+              <p class="section-desc">Fill in the details below and we'll confirm your appointment shortly.</p>
+            </div>
+            <form id="appointmentForm" novalidate aria-label="Appointment booking form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="apptName">Full Name *</label>
+                    <input type="text" id="apptName" name="name" class="form-control-custom" placeholder="Your full name" required data-validate="name" aria-required="true">
+                    <div class="error-message">This field is required.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="apptPhone">Phone Number *</label>
+                    <input type="tel" id="apptPhone" name="phone" class="form-control-custom" placeholder="+91 98765 43210" required data-validate="phone" aria-required="true">
+                    <div class="error-message">Please enter a valid phone number.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="apptEmail">Email Address *</label>
+                    <input type="email" id="apptEmail" name="email" class="form-control-custom" placeholder="you@email.com" required data-validate="email" aria-required="true">
+                    <div class="error-message">Please enter a valid email.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="serviceSelect">Select Service *</label>
+                    <select id="serviceSelect" name="service" class="form-control-custom" required aria-required="true">
+                      <option value="">Choose a service...</option>
+                    </select>
+                    <div class="error-message">Please select a service.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="apptDate">Preferred Date *</label>
+                    <input type="date" id="apptDate" name="date" class="form-control-custom" required aria-required="true">
+                    <div class="error-message">Please select a date.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label for="apptTime">Preferred Time *</label>
+                    <select id="apptTime" name="time" class="form-control-custom" required aria-required="true">
+                      <option value="">Select time...</option>
+                      <option value="09:00 AM">09:00 AM</option>
+                      <option value="10:00 AM">10:00 AM</option>
+                      <option value="11:00 AM">11:00 AM</option>
+                      <option value="12:00 PM">12:00 PM</option>
+                      <option value="01:00 PM">01:00 PM</option>
+                      <option value="02:00 PM">02:00 PM</option>
+                      <option value="03:00 PM">03:00 PM</option>
+                      <option value="04:00 PM">04:00 PM</option>
+                      <option value="05:00 PM">05:00 PM</option>
+                      <option value="06:00 PM">06:00 PM</option>
+                      <option value="07:00 PM">07:00 PM</option>
+                    </select>
+                    <div class="error-message">Please select a time.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label for="apptMessage">Message (Optional)</label>
+                    <textarea id="apptMessage" name="message" class="form-control-custom" rows="4" placeholder="Any special requests or notes..."></textarea>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-rose w-100"><i class="fas fa-calendar-check"></i> Book Appointment</button>
+                </div>
+              </div>
+            </form>
+            <p class="text-center mt-3 mb-0"><small>Or call us directly: <a href="#" data-phone data-phone-display class="text-rose"></a></small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom justify-content-center"><p>&copy; 2026 RAKHI'S MAKEOVERS .2ND</p></div></div></footer>
+  <div class="floating-buttons"><a href="#" class="float-btn float-whatsapp"><i class="fab fa-whatsapp"></i></a><a href="#" class="float-btn float-call"><i class="fas fa-phone-alt"></i></a><button id="backToTop" class="float-btn"><i class="fas fa-chevron-up"></i></button></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+</html>
